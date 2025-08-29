@@ -1,0 +1,12 @@
+name: Test Failing Workflow
+
+on:
+  schedule:
+   - cron: 4/10 * * * *
+
+
+jobs:
+  passing:
+    runs-on: ubuntu-latest
+    steps:
+     - run: echo "FAILED" && exit 1
