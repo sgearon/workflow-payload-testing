@@ -1,0 +1,12 @@
+name: Test Passing Workflow
+
+on:
+  schedule:
+   - cron: 2/10 * * * *
+
+
+jobs:
+  passing:
+    runs-on: ubuntu-latest
+    steps:
+     - run: echo "PASSED"
